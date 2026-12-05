@@ -213,7 +213,14 @@ class RecentsActivity : AppActivity() {
         }
         filterScroll = HorizontalScrollView(this).apply {
             isHorizontalScrollBarEnabled = false
-            addView(filterRow)
+            // HorizontalScrollView's default child height is MATCH_PARENT, which would stretch the
+            // chip row over the whole screen.
+            addView(
+                filterRow,
+                FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT
+                )
+            )
         }
         root.addView(filterScroll, matchWrap())
 
