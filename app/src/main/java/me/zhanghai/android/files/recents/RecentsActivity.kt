@@ -206,9 +206,9 @@ class RecentsActivity : AppActivity() {
             gravity = Gravity.CENTER_VERTICAL
             setPadding(dp(8), dp(4), dp(8), dp(4))
             addView(periodGroup)
-            addView(spacer())
+            addView(spacer(), LinearLayout.LayoutParams(dp(16), dp(1)))
             addView(sortGroup)
-            addView(spacer())
+            addView(spacer(), LinearLayout.LayoutParams(dp(16), dp(1)))
             addView(typeGroup)
         }
         filterScroll = HorizontalScrollView(this).apply {
@@ -291,7 +291,8 @@ class RecentsActivity : AppActivity() {
             }
         }
 
-    private fun spacer(): View = View(this).apply { minimumWidth = dp(16) }
+    // A bare View with wrap_content takes all the space it is offered, so it needs a fixed size.
+    private fun spacer(): View = View(this)
 
     private fun matchWrap() = LinearLayout.LayoutParams(
         ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT
