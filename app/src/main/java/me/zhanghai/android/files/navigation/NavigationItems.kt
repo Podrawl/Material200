@@ -23,6 +23,7 @@ import me.zhanghai.android.files.compat.pathCompat
 import me.zhanghai.android.files.file.JavaFile
 import me.zhanghai.android.files.file.asFileSize
 import me.zhanghai.android.files.ftpserver.FtpServerActivity
+import me.zhanghai.android.files.recents.RecentsActivity
 import me.zhanghai.android.files.settings.Settings
 import me.zhanghai.android.files.settings.SettingsActivity
 import me.zhanghai.android.files.settings.StandardDirectoryListActivity
@@ -48,11 +49,9 @@ val navigationItems: List<NavigationItem?>
                 addAll(storageVolumeItems)
             }
             add(AddStorageItem())
-            val standardDirectoryItems = standardDirectoryItems
-            if (standardDirectoryItems.isNotEmpty()) {
-                add(null)
-                addAll(standardDirectoryItems)
-            }
+            add(null)
+            add(RecentsItem())
+            addAll(standardDirectoryItems)
             val bookmarkDirectoryItems = bookmarkDirectoryItems
             if (bookmarkDirectoryItems.isNotEmpty()) {
                 add(null)
@@ -197,6 +196,21 @@ private class AddStorageItem : NavigationItem() {
 
     override fun onClick(listener: Listener) {
         listener.launchIntent(AddStorageDialogActivity::class.createIntent())
+    }
+}
+
+private class RecentsItem : NavigationItem() {
+    override val id: Long = R.string.navigation_recents.toLong()
+
+    @DrawableRes
+    override val iconRes: Int = R.drawable.recents_icon_white_24dp
+
+    override fun getTitle(context: Context): String =
+        context.getString(R.string.navigation_recents)
+
+    override fun onClick(listener: Listener) {
+        listener.launchIntent(RecentsActivity::class.createIntent())
+        listener.closeNavigationDrawer()
     }
 }
 

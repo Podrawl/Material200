@@ -706,4 +706,38 @@
     <string name="about_author_name_title">Hai Zhang</string>
     <string name="about_author_github_title">Seguir no GitHub</string>
     <string name="about_author_twitter_title">Seguir no Twitter</string>
+
+    <!-- Recents / history screen -->
+    <string name="navigation_recents">Recentes</string>
+    <string name="recents_title">Recentes</string>
+    <string name="recents_tab_recent">Recentes</string>
+    <string name="recents_tab_history">Histórico</string>
+    <string name="recents_tab_largest">Maiores</string>
+    <string name="recents_period_24h">24 h</string>
+    <string name="recents_period_7d">7 dias</string>
+    <string name="recents_period_30d">30 dias</string>
+    <string name="recents_period_90d">90 dias</string>
+    <string name="recents_sort_date">Data</string>
+    <string name="recents_sort_size">Tamanho</string>
+    <string name="recents_filter_all">Todos</string>
+    <string name="recents_type_new">Novo</string>
+    <string name="recents_type_modified">Modificado</string>
+    <string name="recents_type_deleted">Apagado</string>
+    <string name="recents_storage_root">Armazenamento interno</string>
+    <plurals name="recents_files_count">
+        <item quantity="one">%1$d arquivo</item>
+        <item quantity="many">%1$d arquivos</item>
+        <item quantity="other">%1$d arquivos</item>
+    </plurals>
+    <string name="recents_more">+%1$d arquivos</string>
+    <string name="recents_scanning">Varrendo o armazenamento…</string>
+    <string name="recents_empty">Nada neste período.</string>
+    <string name="recents_history_empty">O histórico começa na primeira varredura (%1$s). Arquivos novos, modificados e apagados vão aparecer aqui daqui pra frente.</string>
+    <string name="recents_no_permission">Esta tela precisa de acesso a todos os arquivos. Toque aqui para permitir e depois volte.</string>
+    <string name="recents_scan_now">Varrer agora</string>
+    <string name="recents_open_folder">Abrir pasta</string>
+    <string name="recents_delete">Apagar</string>
+    <string name="recents_delete_confirm_title">Apagar?</string>
+    <string name="recents_delete_confirm_message">%1$s\n%2$s\n\nIsso não pode ser desfeito.</string>
+    <string name="recents_delete_failed">Alguns arquivos não puderam ser apagados.</string>
 </resources>
